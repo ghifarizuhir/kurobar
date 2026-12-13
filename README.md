@@ -1,3 +1,8 @@
+> **This repository is archived.** Development moved to:
+> - App: https://github.com/ghifarizuhir/kurobar-core
+> - Landing: https://github.com/ghifarizuhir/kurobar-landing
+> - Shared UI: https://github.com/ghifarizuhir/kurobar-ui
+
 <p align="center">
   <img src="assets/kurobar-banner.svg" alt="KuroBar Banner" width="100%" />
 </p>
